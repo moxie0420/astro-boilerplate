@@ -16,7 +16,7 @@
     "@million/lint": "^1.0.0-rc.76",
     "@playform/compress": "^0.0.13",
     "@playform/inline": "^0.0.7",
-    "astro": "^4.11.3",
+    "astro": "^5.15.9",
     "astro-compressor": "^0.4.1",
     "astro-icon": "^1.1.0",
     "astro-purgecss": "^4.1.1",
